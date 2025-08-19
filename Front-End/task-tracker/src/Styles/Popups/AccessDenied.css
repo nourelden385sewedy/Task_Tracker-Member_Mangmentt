@@ -1,0 +1,66 @@
+.access-denied-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #ffffff7c, #ffffff7c);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.access-denied-box {
+  background: #fff;
+  padding: 50px 50px;
+  border-radius: 16px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  animation: fadeInUp 0.4s ease-out;
+  max-width: 500px;
+  width: 100%;
+}
+
+.access-denied-box .icon {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.access-denied-box h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #dc3545;
+  margin-bottom: 12px;
+}
+
+.access-denied-box p {
+  font-size: 1rem;
+  color: #6c757d;
+  line-height: 1.5;
+}
+.close-btn{
+  width: 300px;
+  height: 50px;
+  border-radius: 7px;
+  border: 0px;
+  margin-top: 30px;
+  font-size: 20px;
+  background-color: rgba(255, 3, 3, 0.836);
+  color: white;
+  font-weight: 600;
+  transition: 0.3s all;
+}
+
+.close-btn:hover{
+    background-color: rgba(255, 73, 73, 0.836);
+    cursor: pointer;
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

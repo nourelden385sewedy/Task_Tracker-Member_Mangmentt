@@ -1,0 +1,210 @@
+.PopupOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  animation: popupFadeIn 0.3s ease-out;
+}
+
+.PopupContainer {
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  width: 90%;
+  max-width: 800px;
+  max-height: 90vh;
+  overflow-y: auto;
+  animation: popupScaleIn 0.3s ease-out;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  border: 2px solid #e53935;
+}
+
+@keyframes popupFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes popupScaleIn {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.PopupHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #f5f5f5;
+}
+
+.PopupTitle {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #e53935;
+  margin: 0;
+}
+
+.PopupClose {
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 1.6rem;
+  color: #999;
+  transition: all 0.2s ease;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.PopupClose:hover {
+  color: #e53935;
+  background-color: #fff5f5;
+  transform: scale(1.1);
+}
+
+.PopupForm {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.PopupFormRow {
+  display: flex;
+  gap: 20px;
+}
+
+.PopupFormCol {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.PopupLabel {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #333;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.PopupInput,
+.PopupSelect,
+.PopupTextarea {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 0.95rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  background: white;
+  color: #333;
+  outline: none;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.PopupTextarea {
+  resize: vertical;
+  min-height: 80px;
+  line-height: 1.5;
+}
+
+.PopupInput:focus,
+.PopupSelect:focus,
+.PopupTextarea:focus {
+  border-color: #e53935;
+  box-shadow: 0 0 0 3px rgba(229, 57, 53, 0.1);
+}
+
+.PopupSelect {
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+  background-position: right 12px center;
+  background-repeat: no-repeat;
+  background-size: 16px;
+  padding-right: 40px;
+  appearance: none;
+}
+
+.PopupActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 2px solid #f5f5f5;
+}
+
+.PopupButton {
+  padding: 12px 24px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 100px;
+}
+
+.PopupButtonCancel {
+  background: #f8f9fa;
+  color: #495057;
+  border: 2px solid #e9ecef;
+}
+
+.PopupButtonCancel:hover {
+  background: #e9ecef;
+  border-color: #dee2e6;
+}
+
+.PopupButtonConfirm {
+  background: #e53935;
+  color: white;
+  box-shadow: 0 4px 15px rgba(229, 57, 53, 0.3);
+}
+
+.PopupButtonConfirm:hover {
+  background: #c62828;
+  box-shadow: 0 6px 20px rgba(229, 57, 53, 0.4);
+  transform: translateY(-2px);
+}
+
+.PopupError {
+  color: #dc3545;
+  font-size: 0.85rem;
+  margin-top: 5px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .PopupContainer {
+    width: 95%;
+    padding: 20px;
+    margin: 20px;
+  }
+  
+  .PopupFormRow {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .PopupActions {
+    flex-direction: column;
+  }
+  
+  .PopupButton {
+    width: 100%;
+  }
+}

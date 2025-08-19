@@ -1,0 +1,60 @@
+.CardFrame {
+  width: 340px;
+  min-height: 130px;
+  padding: 20px 0px 0px 20px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  border-radius: 8px;
+  transform: scale(1.05);
+  background: white;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.CardFrame:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.CardHorizontal {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.CardIconFrame {
+  width: 75px;
+  height: 75px;
+  border-radius: 500px;
+}
+
+.CardIcon {
+  object-fit: cover;
+  width: 45px;
+  height: 45px;
+  margin: 15px;
+}
+
+.CardLabels {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding-bottom: 20px;
+  padding-right: 5px;
+}
+
+.CardLabelSmall {
+  font-weight: 550;
+  color: gray;
+}
+
+.CardNumberSmall {
+  vertical-align: middle;
+  font-weight: 700;
+  font-size: 25px;
+}
+
+.CardNoteSmall {
+  vertical-align: middle;
+  font-weight: 500;
+  color: gray;
+}

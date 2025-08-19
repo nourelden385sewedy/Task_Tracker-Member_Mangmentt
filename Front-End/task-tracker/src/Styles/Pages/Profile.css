@@ -1,0 +1,296 @@
+.profile-wrapper {
+  padding: 20px 50px;
+  font-family: "Inter", sans-serif;
+  color: #333;
+  margin-top: 2%;
+}
+
+/* Page Title */
+.page-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+/* Profile Card */
+.profile-card {
+  display: flex;
+  align-items: flex-start;
+  background: #fff;
+  gap: 75px;
+  align-items: end;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+  margin-bottom: 32px;
+  position: relative;
+}
+
+/* Avatar */
+.avatar-section {
+  text-align: center;
+}
+.avatar-circle {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 3px solid #e53935;
+}
+.role-badge {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 5px 14px;
+  background: #fdecea;
+  color: #e53935;
+  border-radius: 12px;
+  font-size: 13px;
+}
+
+/* Profile Details */
+.profile-details {
+  min-width: 100px;
+}
+.profile-name {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+.profile-info {
+  font-size: 17px;
+  font-weight: 500;
+}
+.profile-info .icon {
+  color: #888;
+  margin-right: 6px;
+  vertical-align: -2.5px;
+}
+.light-text {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+  margin-top: 5px;
+}
+
+/* Edit Profile Button */
+.edit-profile-btn {
+  position: absolute;
+  bottom: 22px;
+  right: 24px;
+  background: linear-gradient(90deg, #ef4444, #dc2626);
+  color: white;
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease-in-out;
+  box-shadow: 0px 4px 10px rgba(239, 68, 68, 0.4);
+}
+.edit-profile-btn:hover {
+  background: linear-gradient(90deg, #dc2626, #b91c1c);
+  box-shadow: 0px 6px 16px rgba(239, 68, 68, 0.6);
+}
+
+/* Tasks Header */
+.tasks-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.tasks-title {
+  margin-top: 20px; 
+  font-size: 25px;
+  font-weight: 700;
+  color: #e53935;
+  margin-bottom: 20px;
+}
+.task-count {
+  background: #fdecea;
+  color: #e53935;
+  padding: 5px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+}
+
+/* Tasks Table */
+.tasks-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  margin-top: 20px;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 30px;
+  box-shadow: 0.7px 0.6px 2px rgba(0, 0, 0, 0.388);
+}
+.tasks-table thead {
+  background: #f5f5f5;
+}
+.tasks-table th {
+  text-align: left;
+  font-weight: 700;
+  padding: 20px;
+  color: #555;
+  font-size: 17px;
+}
+.tasks-table td {
+  padding: 20px;
+  vertical-align: top;
+  font-size: 15px;
+}
+
+/* Task Title & Description */
+.task-title {
+  font-weight: 600;
+  font-size: 16px;
+}
+.task-desc {
+  font-size: 14px;
+  color: #777;
+}
+
+/* Status */
+.status {
+  padding: 5px 12px;
+  border-radius: 14px;
+  font-size: 13px;
+}
+.status.in-progress {
+  background: #fff3cd;
+  color: #b37f00;
+}
+
+/* Priority */
+.priority {
+  padding: 5px 12px;
+  border-radius: 14px;
+  font-size: 13px;
+}
+.priority.high {
+  background: #fdecea;
+  color: #e53935;
+}
+
+/* Due Date */
+.due-date {
+  color: #e53935;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.due-icon {
+  font-size: 13px;
+}
+.weeks {
+  font-size: 13px;
+  color: #777;
+}
+
+/* Actions */
+.action-icons {
+  display: flex;
+  gap: 12px;
+}
+.check {
+  color: green;
+  font-size: 16px;
+  cursor: pointer;
+}
+.times {
+  color: red;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease;
+}
+
+.logout-btn:hover {
+  background-color: #c82333;
+}
+
+.avatar-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.avatar-icon {
+  font-size: 2rem;
+  color: #666;
+}
+
+.loading {
+  text-align: center;
+  padding: 3rem;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.error {
+  text-align: center;
+  padding: 3rem;
+  color: #dc3545;
+  font-size: 1.1rem;
+}
+
+.no-tasks {
+  text-align: center;
+  padding: 3rem;
+  color: #666;
+}
+
+.no-tasks p {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.status.not-started {
+  background-color: #6c757d;
+  color: white;
+}
+
+.status.in-progress {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+.status.completed {
+  background-color: #28a745;
+  color: white;
+}
+
+.priority.low {
+  background-color: #28a745;
+  color: white;
+}
+
+.priority.medium {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+.priority.high {
+  background-color: #fd7e14;
+  color: white;
+}
